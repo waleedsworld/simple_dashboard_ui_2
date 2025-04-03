@@ -1,0 +1,7 @@
+# OS / editor cruft
+.DS_Store
+._*
+Thumbs.db
+
+# agent scratch (never commit)
+.agent-tmp/
